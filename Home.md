@@ -1,37 +1,34 @@
 Welcome to the EventMap wiki!
-# 系統架構
 ## System Structure
 ![](https://github.com/ChrisXiaoShu/EventMap/blob/master/structure.PNG)
 ##
 ## Folder structure
 ```
 .
-+-- src (code 相關檔案)
-│   +-- mysite (project 主資料夾)
++-- src (code)
+│   +-- mysite (main project folder)
 │   |   +-- map
-│   |   |   +-- migrations (資料庫 migrations檔案)
-│   |   |   +-- models.py (Map相關資料庫table設定)
+│   |   |   +-- migrations
+│   |   |   +-- models.py
 │   |   |   
-│   |   +-- mysite (主網頁設定相關檔案)
+│   |   +-- mysite (web related setting file)
 │   |   |
-│   |   +-- faktory_client (faktory後端client服務)
-│   |   |   +-- scripts (相關script放置位置，皆以manage.py runscript script_name運行)
+│   |   +-- faktory_client (producer code)
+│   |   |   +-- scripts (using manage.py runscript script_name to run)
 │   |   |   
-│   |   +-- faktory_worker (faktory後端worker服務)
-│   |   |   +-- scripts (相關script放置位置，皆以manage.py runscript script_name運行)
+│   |   +-- faktory_worker (web crawler worker code)
+│   |   |   +-- scripts (using manage.py runscript script_name to run crawler worker)
 │   |   |   
 │   |   +-- manage.py
 │   |
-│   +-- Dockerfile (Django image 設定)
-│   +-- test.py (uwsgi 測試檔)
+│   +-- Dockerfile (Django image)
+│   +-- test.py
 │   
-+-- faktory (後端MQ排程服務)
-|   +-- Dockerfile (faktory image 設定)
++-- faktory (the MQ server)
+|   +-- Dockerfile ( MQ server image )
 |   
-+-- docker-compose.yml (建立web container 和 faktory container compose file)
++-- docker-compose.yml (establish web container and faktory container compose file)
 +-- index.html
-+-- points.js (地圖相關點控制)
-+-- points.json (最新活動資訊) 
++-- points.js (web map code)
++-- points.json (latest event point data) 
 ```
-# 前端
-# 後端
